@@ -246,7 +246,8 @@
   }
   
   .stat span{font-size:.85rem;color:#94a396}
-  .stat .youtube-count{visibility:hidden}
+  .stat .youtube-count,
+  .stat .youtube-label{visibility:hidden}
   .band-visual{font-family:"IBM Plex Mono",monospace;font-size:.95rem;line-height:2;color:#9fb0a3;border-left:2px solid var(--marigold);padding-left:20px}
   .band-visual .hl{color:var(--paper)}
 
@@ -436,19 +437,19 @@
             <!-- YouTube Subscribers -->
             <div class="stat">
               <b id="youtubeSubscribers" class="youtube-count" aria-hidden="true"></b>
-              <span>YouTube Subscribers</span>
+              <span class="youtube-label">YouTube Subscribers</span>
             </div>
           
             <!-- YouTube Views -->
             <div class="stat">
               <b id="youtubeViews" class="youtube-count" aria-hidden="true"></b>
-              <span>YouTube Views</span>
+              <span class="youtube-label">YouTube Views</span>
             </div>
           
             <!-- YouTube Videos -->
             <div class="stat">
               <b id="youtubeVideos" class="youtube-count" aria-hidden="true"></b>
-              <span>YouTube Videos</span>
+              <span class="youtube-label">YouTube Videos</span>
             </div>
           
         </div>
